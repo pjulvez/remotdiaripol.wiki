@@ -10,27 +10,14 @@
  3. Crear l'arxiu index.html 
 4. Afegir l'estructura bàsica
  ![3](https://github.com/pjulvez/remotdiaripol/blob/master/3.png?raw=true)
-<!DOCTYPE HTML>
-<html>
-<head>
 
-</head>
-<body>
 
-</body>
-</html>
        
     5. Crear un commit indicant que es crea l'esquelet bàsic del index.html 
 ![4](https://github.com/pjulvez/remotdiaripol/blob/master/4.png?raw=true)
        
     6. Afegir el contingut al head, entre <head> i </head>.
 
-<meta charset="UTF-8" />
-<title></title>
-<link rel="stylesheet" type="text/css" href="style.css" />
-<!--[if IE]>
-<script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script>
-<![endif]-->
 
 
 ![5](https://github.com/pjulvez/remotdiaripol/blob/master/5.png?raw=true)
