@@ -190,3 +190,13 @@ A GITHUB.COM:
 
 
 
+       
+    41. Activar la utilització de gh-pages i l'adreça de la pàgina web que es mostrés: recordar que serà del tipus https://username.github.io/Diariremotoeduardo.
+    42. Afegir un document Readme.md escrit en Markdown, amb el vostre nom, curs i nom- practica “Practica Diari Vostre Nom” i enllaç a la vostra pàgina generada anteriorment.
+       
+    43. Lliurar l'adreça web del vostre master ( repositori). Heu de tenir tots els elements i la pagina s'ha de visualitzar de forma correcta, en particular la carpeta CSS amb el css creat i la carpeta imatges.
+
+    44. Actualitzar-ho amb els commits i canvis fets en el repositori remot ( fent possiblement git fetch i git pull
+
+
+    45. Actualitzar DOCUMENT.MD amb els últims canvis, fer commit corresponent i actualitzar repositori remot.
