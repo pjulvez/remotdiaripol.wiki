@@ -32,21 +32,6 @@
 
     8. Afegir el contingut al body, entre <body> i </body>
 
-<header>
-<h1>Diari de Vostre Nom</h1>
-</header>
-
-<aside>
-<p></p>
-</aside>
-
-<section>
-
-</section>
-
-<footer>
-<p>&copy; 2012 - dissenyat per <a href="http://www.ciclesbalaguer.com" title="DiariVostreNom">VostreNom</a></p>
-</footer>
 ![7](https://github.com/pjulvez/remotdiaripol/blob/master/7.png?raw=true)
 
     9. Crear un commit indicant que s'afegeix l'estructura bàsica del body.
@@ -55,225 +40,153 @@
     10. Crear un repositori en GitHub que s’anomeni RemoteDiariVostreNom (exemple RemoteDiariEduardo)
 ![10](https://github.com/pjulvez/remotdiaripol/blob/master/10.png?raw=true)
     11. Assignar al vostre repostiorio global el remot
+![13](https://github.com/pjulvez/remotdiaripol/blob/master/13.png?raw=true)
 
 
-
-
+    1.Afegir el contingut de section, entre <section> i </section> ( la idea és afegir al menys tres posts en la zona d’articles del vostre document). Podeu afegir notícies, articles etc...
+![14](https://github.com/pjulvez/remotdiaripol/blob/master/14.png?raw=true)
    
     2. Crear un commit indicant que s'afegeix tota l'estructura de la zona de posts. 
+![15](https://github.com/pjulvez/remotdiaripol/blob/master/15.png?raw=true)
 
     3. Crear un arxiu style.css.
 
 
     4. Afegir la següent informació.
 
-html {
-margin: 0;
-padding: 0;
-}
-body {
-width: 940px; 
-margin: 0 acte;
-font: 10pt/1.5em Helvetica,"Helvetica neue", Arial, sans-serif;
- }
-       
-       
+       ![16](https://github.com/pjulvez/remotdiaripol/blob/master/16.png?raw=true)
     5. Crear un commit indicant que s'afegeixen les CSS d'html i de body. 
 
 
-
+![17](https://github.com/pjulvez/remotdiaripol/blob/master/17.png?raw=true)
 
 
     6. Afegir la següent informació.
 
-header,section,article,aside,footer{ 
-display: block;
-}
-
- aside {
- 	float: left; width: 470px;
-min-height: 480px;
-background: url(logo.png) center top no-repeat;
- 	margin: 0 0 20px 0;
-}
-
+![18](https://github.com/pjulvez/remotdiaripol/blob/master/18.png?raw=true)
     7. Crear un commit indicant que s'afegeixen les CSS de diversos elements HTML5: header, section, article, aside i footer. 
+![19](https://github.com/pjulvez/remotdiaripol/blob/master/19.png?raw=true)
        
     8. Afegir en el directori arrel de projecte el logotip que apareixerà en la barra lateral esquerra: logo.png ( podeu ficar la imatge que vulgueu)
+
+![20](https://github.com/pjulvez/remotdiaripol/blob/master/20.png?raw=true)
        
     9. Crear un commit indicant que s'afegeix el logotip del Vostre Diari.
 
-
+![21](https://github.com/pjulvez/remotdiaripol/blob/master/21.png?raw=true)
     10. Afegir la següent informació.
- section {
-float: right; width: 428px;
-padding-left: 20px; margin: 0 0 20px 0px;
-//border-left: 1px dotted #000;
-}
 
-section h2 {
-font: 14pt Helvetica,"Helvetica neue", Arial, sans-serif; 
-font-weight: lighter;
-text-transform: uppercase; 
-color: #493831;
-padding-bottom: 10px; 
-margin: 0;
-}
-
-
+![22](https://github.com/pjulvez/remotdiaripol/blob/master/22.png?raw=true)
     11. Crear un commit indicant que s'afegeixen les CSS de section.
 
-
+![23](https://github.com/pjulvez/remotdiaripol/blob/master/23.png?raw=true)
 
     12. Afegir la següent informació.
-
-footer{
-clear:both !important; 
-width:940px;
-height: 100px; 
-padding: 10px; 
-color:#200f08 ;
-//border-top: 1px dotted #000; 
-background:#fff;
-}
-
-
-
-
-
+![24](https://github.com/pjulvez/remotdiaripol/blob/master/24.png?raw=true)
 
     13. Crear un commit indicant que s'afegeixen les CSS del footer.
 
-
-
-
-
-
+![25](https://github.com/pjulvez/remotdiaripol/blob/master/25.png?raw=true)
 
     14. Afegir la següent informació.
-
-h1 {
-font: 32pt Helvetica,"Helvetica neue", Arial, sans-serif; 
-text-align: center;
-text-transform: uppercase; 
-color: #000;
-padding-top: 30px ;
-text-shadow: 1px 1px 2px #fff;
-}
-a:hover {
-border-bottom:1px dotted #d2543c;
-}
-
-a img {
-border:none;
-}
-
-
-
-
-
-
-
-
-
-
+![26](https://github.com/pjulvez/remotdiaripol/blob/master/26.png?raw=true)
 
 
     15. Crear un commit indicant que s'afegeixen les CSS de l'H1 i dels enllaços.
-
+![27](https://github.com/pjulvez/remotdiaripol/blob/master/27.png?raw=true)
 
 
     16. Actualitzar la pàgina remota de forma regular fent amb l'ordre push. 
 git push [nom-remot][nomeni-branca] ( és possible que tingueu que pujar mes d'una branca en algun moment de la practica)
-
+![28](https://github.com/pjulvez/remotdiaripol/blob/master/28.png?raw=true)
 
     17. Crear una etiqueta de v1.0
+![29](https://github.com/pjulvez/remotdiaripol/blob/master/29.png?raw=true)
 
     18. Crear una branca “develop”. 
 
+![30](https://github.com/pjulvez/remotdiaripol/blob/master/30.png?raw=true)
+
     19. En aquesta branca de desenvolupament anem a realitzar diverses tasques: 
+![32](https://github.com/pjulvez/remotdiaripol/blob/master/32.png?raw=true)
 
     20. Crear un directori de images i moure allí el logotip logo.png.
+![33](https://github.com/pjulvez/remotdiaripol/blob/master/33.png?raw=true)
        
     21. Crear un commit indicant que es mou el logotip a la carpeta images. 
+![34](https://github.com/pjulvez/remotdiaripol/blob/master/34.png?raw=true)
 
 
     22. Crear un directori de CSS i moure allí les CSS style.css.
+![35](https://github.com/pjulvez/remotdiaripol/blob/master/35.png?raw=true)
 
     23. Crear un commit indicant que es mou la CSS a la carpeta CSS.
+![36](https://github.com/pjulvez/remotdiaripol/blob/master/36.png?raw=true)
+
        
     24. Canviar les referències a la CSS en el index.htm i al logotip logo.png en la CSS.
-
+![37](https://github.com/pjulvez/remotdiaripol/blob/master/37.png?raw=true)
 
 
 
     25. Crear un commit indicant que es canvien les referències a les CSS i a les imatges al reorganitzar-les en directoris. 
-
+![38](https://github.com/pjulvez/remotdiaripol/blob/master/38.png?raw=true)
 
 
 
     26. Actualitzar la pàgina remota de forma regular fent amb l'ordre push. 
 
-
+![40](https://github.com/pjulvez/remotdiaripol/blob/master/40.png?raw=true)
 
     27. Anar al vostre repositori en Github.com i comprovar que ho teniu idèntic al vostre repositori local.
-
+![41](https://github.com/pjulvez/remotdiaripol/blob/master/41.png?raw=true)
 
 
 A GITHUB.COM:
 
     28. Crear una branca “bugfix” a partir de la “master” per resoldre una sèrie de modificacions.
-
+![42](https://github.com/pjulvez/remotdiaripol/blob/master/42.png?raw=true)
 
     29. Treure els comentaris en les CSS de les dues vores (comencen per //border ).
-
-
-
-
-
-
-
-
-
-
-
+![43](https://github.com/pjulvez/remotdiaripol/blob/master/43.png?raw=true)
 
 
 
     30. Crear un commit indicant que introdueixen les vores en la barra dreta i en el footer. 
 
-
+![44](https://github.com/pjulvez/remotdiaripol/blob/master/44.png?raw=true)
     31. Introduir com a títol “Diari de Vostre Nom”.
-
-
-
-
-
-
+![45](https://github.com/pjulvez/remotdiaripol/blob/master/45.png?raw=true)
 
 
     32. Crear un commit indicant que s'introdueix el títol a la pàgina. 
-
+![46](https://github.com/pjulvez/remotdiaripol/blob/master/46.png?raw=true)
 
 
     33. Canviar 2012 per 2018 en el footer. Treure (c).
-
+![47](https://github.com/pjulvez/remotdiaripol/blob/master/47.png?raw=true)
 
     34. Crear un commit indicant que es realitzen petits ajustos en el footer. 
-
+![48](https://github.com/pjulvez/remotdiaripol/blob/master/48.png?raw=true)
 
 
 
     35. Crear una etiqueta de v1.1
+![49](https://github.com/pjulvez/remotdiaripol/blob/master/49.png?raw=true)
 
     36. Portar aquests canvis a la branca “master” ( realitzar un merge). 
+![50](https://github.com/pjulvez/remotdiaripol/blob/master/50.png?raw=true)
 
     37. Esborrar la branca “bugfix”.
+![51](https://github.com/pjulvez/remotdiaripol/blob/master/51.png?raw=true)
 
     38. Portar els canvis de la branca “develop” a la branca “master”. Resoldre els conflictes, si hi hagués. 
+![52](https://github.com/pjulvez/remotdiaripol/blob/master/52.png?raw=true)
        
     39. Crear una etiqueta de v1.2
        
-
+![53](https://github.com/pjulvez/remotdiaripol/blob/master/53.png?raw=true)
     40. Afegir fitxer DOCUMENT.MD amb tota la pràctica, captura de pantalla, explicacions etc…També en Markdown. ( en github). Podeu triar entre elaborar-lo en local i pujar-ho a github ( ex: drag and drop) o treballar directament en l'editor de Github.
+
+
 
