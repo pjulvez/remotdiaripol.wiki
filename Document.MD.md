@@ -208,3 +208,24 @@ A GITHUB.COM:
 ![59](https://github.com/pjulvez/remotdiaripol/blob/master/59.png?raw=true)
 
     45. Actualitzar DOCUMENT.MD amb els últims canvis, fer commit corresponent i actualitzar repositori remot.
+
+
+2 – Fork d’una pàgina Web utilitzant eines Git i Github
+
+Vegeu el següent vídeo com explica com es pot col·laborar en diferents projectes de software lliure o fer canvis en repositori de forma general.
+https://www.youtube.com/watch?v=_NrSWLQsDL4&list=PLRqwX-V7Uu6ZF9C0YMKuns9sLDzK6zoiV&index=3
+
+Feu el mateix però agafeu com referència: https://github.com/ejgutierrez74/Billiards, feu un fork ( això crearà una còpia del repositori en el vostre compte: tipus github.com/username/Billiards) hi aneu al fitxer Billiards/src/Billiards.cpp i feu alguna modificació ( ex: canviar el text que fica a cout). Feu un pull request a l’original. Us aprovaré el canvi o el denegaré.
+![fork](https://github.com/pjulvez/remotdiaripol/blob/master/fork.png?raw=true)
+
+![pull-request](https://github.com/pjulvez/remotdiaripol/blob/master/pull_request.png?raw=true)
+3 – Clonar un repositori
+
+Cloenu el projecte: https://github.com/ejgutierrez74/individual i ho descarregeu a una carpeta local. Vegeu els remotes que té. Feu una inspecció amb git log dels commits i historial del projecte. Feu alguna modificació al  poema i un commit. NO el torneu a pujar ni res. Els canvis han de restar al vostre repositori local. 
+
+![poet](https://github.com/pjulvez/remotdiaripol/blob/master/poeta.txt.png?raw=true)
+![commit](https://github.com/pjulvez/remotdiaripol/blob/master/commit_cometa.png?raw=true)
+
+
+
+
